@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Vibhanshu Jain | Software &amp; Java Developer Portfolio</title>
+    <meta
+      name="title"
+      content="Vibhanshu Jain | Software &amp; Java Developer Portfolio"
+    />
+    <meta
+      name="description"
+      content="Portfolio of Vibhanshu Jain — B.Tech Computer Science Engineering student (9.58 CGPA) skilled in Java, Data Structures &amp; Algorithms, React, HTML, CSS, JavaScript, and MySQL."
+    />
+    <meta
+      name="keywords"
+      content="Vibhanshu Jain, Software Developer, Java Developer, Full Stack Developer, Chitkara University, B.Tech CSE, React, DSA, Portfolio"
+    />
+    <meta name="author" content="Vibhanshu Jain" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#4f46e5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vibhanshu Jain | Software &amp; Java Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore the projects, technical skills, academic record (9.58 CGPA), and contact details of Vibhanshu Jain."
+    />
+    <meta property="og:image" content="./profile.jpeg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vibhanshu Jain | Software &amp; Java Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="B.Tech CSE student passionate about Java, DSA, and software development."
+    />
+    <meta name="twitter:image" content="./profile.jpeg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Google Fonts: Inter, Poppins & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent Theme Flash Before First Paint -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-indigo-500/20 selection:text-indigo-700 dark:bg-zinc-950 dark:text-zinc-100 dark:selection:bg-indigo-400/25 dark:selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
