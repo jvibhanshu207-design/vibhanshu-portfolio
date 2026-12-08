@@ -158,7 +158,11 @@ export function Projects() {
     contact.socials.find((s) => s.name.toLowerCase().includes('github'))?.url || '#contact';
 
   return (
-    <section id="projects" aria-labelledby="projects-heading" className="py-20 sm:py-24">
+    <section
+      id="projects"
+      aria-labelledby="projects-heading"
+      className="border-t border-slate-200/80 py-20 sm:py-24 dark:border-zinc-800/80"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading

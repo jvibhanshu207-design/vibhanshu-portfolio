@@ -42,6 +42,7 @@ export const portfolioData = {
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About' },
     { id: 'skills', label: 'Skills' },
+    { id: 'coding-profiles', label: 'Profiles' },
     { id: 'projects', label: 'Projects' },
     { id: 'experience', label: 'Education' },
     { id: 'contact', label: 'Contact' },
@@ -99,6 +100,50 @@ export const portfolioData = {
       ],
     },
   ],
+
+  // 4b. Coding Profiles (LeetCode & GeeksforGeeks)
+  codingProfiles: [
+    {
+      id: 'leetcode',
+      platform: 'LeetCode',
+      username: 'vibhanshu003',
+      url: 'https://leetcode.com/u/vibhanshu003/',
+      buttonLabel: 'View LeetCode Profile',
+      tagline: 'Algorithmic problem solving & Data Structures practice in Java.',
+      statsEndpoint: 'https://leetcode-api-faisalshohag.vercel.app/vibhanshu003',
+    },
+    {
+      id: 'geeksforgeeks',
+      platform: 'GeeksforGeeks',
+      username: 'jvibhannz5i',
+      url: 'https://www.geeksforgeeks.org/profile/jvibhannz5i',
+      buttonLabel: 'View GFG Profile',
+      tagline: 'Topic-wise DSA practice, CS fundamentals, and coding challenges.',
+      statsEndpoint: '',
+    },
+  ],
+
+  // 4c. GitHub Repositories & LinkedIn Activity Showcase
+  developerActivity: {
+    github: {
+      username: 'jvibhanshu207-design',
+      profileUrl: 'https://github.com/jvibhanshu207-design',
+      reposUrl: 'https://github.com/jvibhanshu207-design?tab=repositories',
+      userApi: 'https://api.github.com/users/jvibhanshu207-design',
+      reposApi:
+        'https://api.github.com/users/jvibhanshu207-design/repos?sort=updated&per_page=4',
+      tagline: 'Open-source practice, academic builds, and frontend experiments.',
+    },
+    linkedin: {
+      handle: 'vibhanshu-jain1980',
+      profileUrl: 'https://www.linkedin.com/in/vibhanshu-jain1980',
+      postsUrl: 'https://www.linkedin.com/in/vibhanshu-jain1980/recent-activity/all/',
+      headline: "B.Tech CSE '29 @ Chitkara University (9.58 CGPA) • Java & DSA",
+      topics: ['#Java', '#DSA', '#WebDevelopment', '#ChitkaraUniversity'],
+      // Add real LinkedIn post items here anytime: { title, date, url }
+      featuredPosts: [],
+    },
+  },
 
   // 5. Projects Section (Add new projects to this array anytime)
   projects: [
